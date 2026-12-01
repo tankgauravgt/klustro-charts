@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   azure-external-secrets:
   - apiVersion: v2
+    created: "2026-12-01T19:21:11.876593686Z"
+    description: Azure Key Vault ClusterSecretStore and ExternalSecret for External
+      Secrets Operator
+    digest: cc174c1f92708545b17cd53faf63b5a22f8fb5491abd6fc0a7d38b650c84eba2
+    name: azure-external-secrets
+    type: application
+    urls:
+    - https://github.com/tankgauravgt/klustro-charts/releases/download/azure-external-secrets-0.2.0/azure-external-secrets-0.2.0.tgz
+    version: 0.2.0
+  - apiVersion: v2
     created: "2026-12-01T19:12:06.165014258Z"
     description: Azure Key Vault ClusterSecretStore and ExternalSecret for External
       Secrets Operator
@@ -21,4 +31,4 @@ entries:
     urls:
     - https://github.com/tankgauravgt/klustro-iaac/releases/download/azure-external-secrets-0.1.0/azure-external-secrets-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-01T19:12:06.165022831Z"
+generated: "2026-12-01T19:21:11.876603845Z"
