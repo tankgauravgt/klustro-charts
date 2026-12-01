@@ -1,6 +1,8 @@
 namespace:
   # Namespace that receives the ExternalSecret and the synced Secret
   name: ""
+  # Set to false when the namespace already exists and is not managed by Helm
+  create: true
 
 azure:
   tenantId: ""
