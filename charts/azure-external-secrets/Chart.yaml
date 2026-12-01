@@ -2,4 +2,4 @@ apiVersion: v2
 name: azure-external-secrets
 description: Azure Key Vault ClusterSecretStore and ExternalSecret for External Secrets Operator
 type: application
-version: 0.1.1
+version: 0.2.0
