@@ -1,0 +1,25 @@
+namespace:
+  # Namespace that receives the ExternalSecret and the synced Secret
+  name: ""
+
+azure:
+  tenantId: ""
+  vaultUrl: ""
+
+# Service principal credentials, read from this Kubernetes Secret
+auth:
+  secretName: k8s-service-principal
+  secretNamespace: default
+  clientIdKey: AZURE_CLIENT_ID
+  clientSecretKey: AZURE_CLIENT_SECRET
+
+clusterSecretStore:
+  name: azure-secret-store
+
+externalSecret:
+  name: azure-secret
+  refreshInterval: 1m
+  target:
+    name: secrets
+    deletionPolicy: Delete
+  findNameRegexp: ".*"
