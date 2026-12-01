@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>charts.tankgauravgt.me</title>
+  <style>
+    :root { --fg: #1f2328; --muted: #656d76; --bg: #ffffff; --code: #f6f8fa; --link: #0969da; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) { --fg: #e6edf3; --muted: #9198a1; --bg: #0d1117; --code: #161b22; --link: #4493f8; }
+    }
+    :root[data-theme="dark"] { --fg: #e6edf3; --muted: #9198a1; --bg: #0d1117; --code: #161b22; --link: #4493f8; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 16px; }
+    h1 { font-size: 1.8rem; margin-bottom: 0.25rem; }
+    p.lead { color: var(--muted); margin-top: 0; }
+    pre { background: var(--code); padding: 12px 16px; border-radius: 6px; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+    a { color: var(--link); }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>charts.tankgauravgt.me</h1>
+    <p class="lead">Helm chart repository.</p>
+
+    <h2>Add the repository</h2>
+    <pre><code>helm repo add tankgauravgt https://charts.tankgauravgt.me
+helm repo update</code></pre>
+
+    <h2>Index</h2>
+    <p>The chart index is at <a href="index.yaml">index.yaml</a>.</p>
+  </main>
+</body>
+</html>
