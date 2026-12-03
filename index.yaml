@@ -31,4 +31,15 @@ entries:
     urls:
     - https://github.com/tankgauravgt/klustro-iaac/releases/download/azure-external-secrets-0.1.0/azure-external-secrets-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-01T19:21:11.876603845Z"
+  inotify:
+  - apiVersion: v2
+    created: "2026-12-03T16:57:24.229303802Z"
+    description: DaemonSet that raises node inotify limits to fix fsnotify watcher
+      "too many open files" errors
+    digest: 22a60d144ec238006d7e18e58ba10515ad5232f6494e52d2172769e30acaf897
+    name: inotify
+    type: application
+    urls:
+    - https://github.com/tankgauravgt/klustro-charts/releases/download/inotify-0.1.0/inotify-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-03T16:57:24.229322677Z"
