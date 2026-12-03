@@ -1,0 +1,5 @@
+apiVersion: v2
+name: inotify
+description: DaemonSet that raises node inotify limits to fix fsnotify watcher "too many open files" errors
+type: application
+version: 0.1.0

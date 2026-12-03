@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: {{ .Values.name }}
+  namespace: {{ .Release.Namespace | quote }}
+spec:
+  selector:
+    matchLabels:
+      name: {{ .Values.name }}
+  template:
+    metadata:
+      labels:
+        name: {{ .Values.name }}
+    spec:
+      hostPID: {{ .Values.hostPID }}
+      containers:
+        - name: sysctl
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          securityContext:
+            privileged: {{ .Values.securityContext.privileged }}
+          command:
+            - /bin/sh
+            - -c
+            - |
+              nsenter -t 1 -m -u -n -i sysctl -w fs.inotify.max_user_instances={{ .Values.sysctl.maxUserInstances }}
+              nsenter -t 1 -m -u -n -i sysctl -w fs.inotify.max_user_watches={{ .Values.sysctl.maxUserWatches }}
+              nsenter -t 1 -m -u -n -i sh -c 'echo -e "fs.inotify.max_user_instances={{ .Values.sysctl.maxUserInstances }}\nfs.inotify.max_user_watches={{ .Values.sysctl.maxUserWatches }}" > /etc/sysctl.d/99-inotify.conf'
+              sleep infinity

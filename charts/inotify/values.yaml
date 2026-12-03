@@ -1,0 +1,15 @@
+name: tune-inotify
+
+image:
+  repository: busybox
+  tag: "1.36"
+  pullPolicy: IfNotPresent
+
+hostPID: true
+
+securityContext:
+  privileged: true
+
+sysctl:
+  maxUserInstances: 8192
+  maxUserWatches: 524288
